@@ -4,7 +4,11 @@ I'm a developer based in Shenzhen, China. I build reliable, trustworthy AI agent
 
 ## Open source
 
-I contributed a Java HTTP client to **FunASR**. Other merged work includes ONNX export fixes in **icefall**, Python and serialization fixes in **Vosk**, streaming endpoint handling in **sherpa-onnx**, and tool-call validation in **DSPy**.
+### FunASR
+
+- [Java HTTP client (modelscope/FunASR #1667)](https://github.com/modelscope/FunASR/pull/1667) — Merged April 2024. Contributed a Java HTTP-to-WebSocket service for FunASR and incorporated maintainer feedback on configuration and runtime layout.
+
+Other merged work includes ONNX export fixes in **icefall**, Python and serialization fixes in **Vosk**, streaming endpoint handling in **sherpa-onnx**, and tool-call validation in **DSPy**.
 
 <details>
 <summary>Browse pull requests by project</summary>
