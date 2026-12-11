@@ -2,7 +2,7 @@
 
 I'm a developer based in Shenzhen, China. I build reliable AI agents with a focus on keeping operating costs low. My speech and model training work includes large-scale automatic speech recognition (ASR) corpus cleaning and curation, and supervised fine-tuning (SFT).
 
-[GitHub achievements](https://github.com/Virtuoso461?tab=achievements) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AVirtuoso461+is%3Amerged) · [Open pull requests](https://github.com/pulls?q=is%3Apr+author%3AVirtuoso461+is%3Aopen)
+[GitHub achievements](https://github.com/Virtuoso461?tab=achievements) · [Merged pull requests](https://github.com/search?q=is%3Apr+author%3AVirtuoso461+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+author%3AVirtuoso461+is%3Aopen&type=pullrequests)
 
 ## Open-source contributions
 
